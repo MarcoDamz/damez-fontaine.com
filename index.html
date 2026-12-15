@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Damez-Fontaine</title>
+<meta name="description" content="Nom de domaine appartenant à la famille Damez-Fontaine">
+<style>
+  :root { --ink:#0d1b1e; --paper:#f4f1ea; --accent:#e4572e; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; }
+  body { background:var(--paper); color:var(--ink); font-family: Georgia, "Times New Roman", serif;
+         display:flex; flex-direction:column; justify-content:center; padding:8vw; }
+  .tag { font-family: ui-monospace, Menlo, Consolas, monospace; font-size:.8rem; letter-spacing:.2em;
+         text-transform:uppercase; color:var(--accent); margin-bottom:2rem; }
+  h1 { font-size:clamp(2.6rem, 9vw, 7rem); line-height:.95; font-weight:400; letter-spacing:-.02em; }
+  p { font-size:clamp(1.05rem, 2vw, 1.35rem); max-width:34em; margin-top:2rem; line-height:1.5; }
+  a.cta { display:inline-block; margin-top:3rem; font-family: ui-monospace, Menlo, Consolas, monospace;
+          font-size:1rem; color:var(--paper); background:var(--ink); padding:1rem 1.6rem; text-decoration:none;
+          transition:background .2s; }
+  a.cta:hover { background:var(--accent); }
+  footer { margin-top:auto; padding-top:4rem; font-family: ui-monospace, Menlo, Consolas, monospace; font-size:.75rem; opacity:.6; }
+</style>
+</head>
+<body>
+  <div class="tag">damez-fontaine.com</div>
+  <h1>Damez<br>Fontaine</h1>
+  <p>La famille Damez-Fontaine est une grande famille. Pour toute question relative à ce nom de domaine, vous pouvez me contacter à l'adresse suivante&nbsp;: <span id="contact"><noscript>marc [arobase] damez-fontaine [point] com</noscript></span></p>
+  <script>
+    (function () {
+      var u = ["c", "r", "a", "m"].reverse().join("");
+      var d = ["damez", "fontaine"].join("-") + "." + ["c", "o", "m"].join("");
+      var a = document.createElement("a");
+      a.href = "mai" + "lto:" + u + "@" + d;
+      a.textContent = u + "@" + d;
+      a.style.color = "inherit";
+      document.getElementById("contact").replaceChildren(a);
+    })();
+  </script>
+  <a class="cta" href="https://marc.damez-fontaine.com">Découvrir les offres de Marc &rarr;</a>
+  <footer>© 2026 Damez-Fontaine</footer>
+</body>
+</html>
